@@ -4,7 +4,7 @@ mTree is a suite of tools supporting computational experimental economics. It al
 
 You can find detailed documentation at: http://mtree.readthedocs.io/en/latest/
 
-# Instructions for cloning develop to make it your default 
+# Instructions for cloning the develop branch to your workstation to use as your mTree egg source
 1. Clone the git repository locally
 > git clone git@github.com:gmucsn/mTree.git
 2. Checkout the develop branch from origin using:
